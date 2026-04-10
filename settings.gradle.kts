@@ -22,6 +22,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "Social Sparks"
+rootProject.name = "Supermarket Stock Manager"
 include(":app")
- 

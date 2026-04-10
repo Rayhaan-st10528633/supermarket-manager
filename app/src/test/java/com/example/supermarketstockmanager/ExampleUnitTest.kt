@@ -1,4 +1,4 @@
-package com.example.socialsparks
+package com.example.supermarketstockmanager
 
 import org.junit.Test
 
